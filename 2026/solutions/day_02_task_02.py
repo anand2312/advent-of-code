@@ -1,8 +1,7 @@
 from collections import Counter
-from operator import itemgetter
 
 from helpers import Puzzle
-from day_02_task_01 import Waypoints, next_waypoint_of
+from day_02_task_01 import next_waypoint_of
 
 
 puzzle = Puzzle(day=2)
