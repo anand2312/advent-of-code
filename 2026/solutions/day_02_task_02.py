@@ -16,7 +16,7 @@ def main(program: str) -> int:
     counts = Counter(program)
 
     while used < len(program):
-        distances = {k: next_waypoint_of(k, idx) for k in "roygbv"}
+        distances = {k: next_waypoint_of(k, idx) for k in "roygbv"}  # type: ignore
         best_colour = max(distances, key=lambda x: distances[x] if counts[x] > 0 else -1)
         counts[best_colour] -= 1
         idx += distances[best_colour]
